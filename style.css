@@ -1,0 +1,365 @@
+ *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+  font: 15px/1.5  "Times New Roman", serif;
+  background: #f4f4f4;
+  /*line-height: 1.6;*/
+  color: var(--text);
+ 
+}
+
+
+/*
+
+    body{
+  font: 15px/1.5 Arial, Helvetica,sans-serif;
+  padding:0;
+  margin:0;
+  background-color:#f4f4f4;
+}
+
+*/
+
+        /*animation*/
+
+/*body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #282c34;
+    color: #61dafb;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2rem;
+}*/
+
+.typing-container {
+    display: inline-block;
+}
+
+.typing-text{
+
+    
+}
+
+.cursor {
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+.menu_bar{
+   background-color: black;
+   background: cover;
+   height: 72px;
+   width: 100%;
+   justify-content: space-between;
+   display: flex;
+   align-items: center;
+   padding: 0 1%;
+}
+
+     /*sticky*/
+        div.sticky {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  padding: 5px;
+  background-color: black;
+  border: 1px solid black;
+}     
+     /*End here*/
+
+
+
+  /* brand Logo */
+
+h6{
+ background-image: url(jr.jpg); 
+ position: relative;
+ background-position: center;
+ background-size: 200px;
+ display: inline-block;
+ height: 70px;
+ width: 100px;
+ text-indent: -99999999px;
+}
+
+
+
+
+.container{
+    margin-left: 10%;
+    align-items: center;
+    border-align: center;
+    background: black;
+    margin-top: 1px;
+    border: 1px solid black;
+    border-radius: 5px;
+    color: white;
+}
+
+
+
+
+.menu_bar ul{
+    list-style: none;
+    display: flex;
+}  
+
+
+.menu_bar ul li{
+    padding: 4px;
+    margin-left: 1%;
+    position: relative;
+  padding-top: 30px;
+}
+
+
+.menu_bar ul li {
+    text-decoration: none;       
+    background: linear-gradient(to right, #ffffea, #ffffea);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: auto;
+}
+
+
+   .gradient-text {
+            font-size: 48px;
+            font-weight: bold;
+            background: linear-gradient(to right, red, #ffffea, #ffffea);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+    .gradient-text, h1 {
+     text-align: left;
+     margin-top: -20px;              
+    }
+
+       /*Example*/
+
+      /*Header*/
+      
+   /* Header/Blog Title */
+.header {
+  padding: 30px;
+  text-align: center;
+  background: black;
+  border-bottom-left-radius: 10%;
+  border-bottom-right-radius: 10%;
+  
+ }
+  
+.header h3 {
+  font-size: 40px;
+  text-align: right;
+ 
+}
+
+.header, p{
+   color: #ffffea;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #ddd;
+  margin-top: 20px;
+}
+
+/* exampleeeeeeeeeee*/
+
+
+    div.sticky_menu{
+  position: -webkit-sticky;
+  position: sticky;
+  top: 12%;
+  padding: 1px;
+  background-color: transparent;
+  border: 1px;
+  border-radius: 15px;
+}  
+        
+        
+        
+/*new toggle*/
+ .nav-toggle {
+            position: fixed;
+            top: 31px;
+            left: 91%;
+            z-index: 100;
+            cursor: pointer;
+            transition: all 0.3s;        
+        }
+
+
+      .nav-toggle:hover{
+          background: transparent;
+          transition: all 0.2s;
+      }
+
+
+
+        .nav-toggle .bar {
+            width: 20px;
+            height: 3px;
+            background: #ffffea;
+            margin: 4px 0;
+            transition: all 0.3s;
+            
+        }
+
+        .nav-toggle.active .bar:nth-child(1) {
+            transform: rotate(-45deg) translate(-6px, 6px);
+        }
+
+        .nav-toggle.active .bar:nth-child(2) {
+            opacity: 0;
+        }
+
+        .nav-toggle.active .bar:nth-child(3) {
+            transform: rotate(45deg) translate(-6px, -6px);
+        }
+
+        .nav-menu {
+        
+            position: fixed;
+            top: 11%;
+            left: -400px;
+            width: 170px;
+            height: 70%;
+       /*     background: linear-gradient(to right, transparent, gray, gray, gray, gray, transparent); */          
+            transition: all 1s;
+            padding: 15px;
+            box-shadow: 2px 0 5px rgba(2,2,2,2.9);
+            z-index: 99;
+            border-radius: 15px;
+            border: 1px solid black;
+        }
+
+        .nav-menu.active {
+            left: 0%;
+        }
+
+        .nav-menu ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 30px;
+          
+        }
+
+        .nav-menu ul li {
+            margin-top: 25px;
+            padding: 15px;
+            background-image: url(jr2.jpg);
+            position: relative;
+            backdrop-filter: brightness(30%);
+            border-radius: 20px;
+        }
+
+        .nav-menu ul li a {
+            text-decoration: none;
+            color: #ffffea;
+            font-size: 18px;
+        }
+
+        .nav-menu  a:hover{
+            color: black;         
+        }
+        
+        .nav-menu ul li a.active{
+            color: #55ff6d;
+       }
+       
+       
+  
+       /*example*/        
+        /* Projects Section */
+        .projects {
+            padding: 4rem 2rem;
+            background: var(--light);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+           /* transition: transform 0.3s; */
+        }
+
+      /*  .project-card:hover {
+            transform: translateY(-5px);
+        }  */
+
+       
+/* Global */
+.containerr{
+  width:80%;
+  margin:auto;
+  overflow:hidden;
+}
+
+
+
+
+/* Showcase */
+#showcase{
+  min-height:400px;
+  background: url(m.jpg) no-repeat;
+  background-position: center;
+  background-size: cover;
+  text-align:center;
+  color:#ffffff;
+}
+
+#showcase h1{
+  margin-top:100px;
+  font-size:55px;
+  margin-bottom:10px;
+}
+
+#showcase p{
+  font-size:20px;
+}
+
+
+
+/* Showcase */
+#showcases{
+  min-height:400px;
+  background: url(mom.jpg) no-repeat;
+  background-position: center;
+  background-size: cover;
+  text-align:center;
+  color:#ffffff;
+}
